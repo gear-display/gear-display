@@ -1,0 +1,10 @@
+# Build tools and output
+android/tools/
+android/build/
+*.apk
+*.idsig
+__pycache__/
+
+# Signing keys must never be committed
+*.jks
+*.keystore
