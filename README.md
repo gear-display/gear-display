@@ -60,6 +60,10 @@ Install a newer version straight over the old one to keep your settings.
 Please use [Issues](../../issues), and include your trainer model, phone and Android version. This is a spare-time project,
 shared as it is, so replies and fixes are not guaranteed.
 
+## Support the app
+
+Gear Display is free. If it is useful to you, you can [buy me a coffee](https://buymeacoffee.com/geardisplay). Thank you!
+
 ## How it works
 
 The trainer has a Bluetooth service, `FD00`. The app listens on `FD09` and writes to `FD0A`. The last byte of each message
