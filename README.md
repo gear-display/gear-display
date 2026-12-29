@@ -13,6 +13,8 @@ Not connected with or endorsed by ThinkRider. Use it at your own risk.
   <img src="screenshots/settings.png" width="24%" alt="Settings, with the 5%, 8% and 12% modes, sounds and vibration">
 </p>
 
+**[Watch a 45-second video of it working](https://youtu.be/W-FAE81RRkw)**
+
 ## What it does
 
 - **Big gear number**, numbered from 1, the easiest. You can switch to the trainer's own numbers, such as -15 to +10.
