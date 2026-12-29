@@ -6,6 +6,13 @@ A free Android app that shows your current virtual gear in very large numbers on
 
 Not connected with or endorsed by ThinkRider. Use it at your own risk.
 
+<p>
+  <img src="screenshots/gear.png" width="24%" alt="Gear 16 in very large white numbers">
+  <img src="screenshots/near-the-end.png" width="24%" alt="Gear 22 in yellow, close to the hardest gear">
+  <img src="screenshots/lowest-gear.png" width="24%" alt="Gear 1 in red, marked lowest">
+  <img src="screenshots/settings.png" width="24%" alt="Settings, with the 5%, 8% and 12% modes, sounds and vibration">
+</p>
+
 ## What it does
 
 - **Big gear number**, numbered from 1, the easiest. You can switch to the trainer's own numbers, such as -15 to +10.
