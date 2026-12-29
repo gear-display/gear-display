@@ -64,8 +64,8 @@ shared as it is, so replies and fixes are not guaranteed.
 
 Gear Display is free. If it is useful to you, you can [buy me a coffee](https://buymeacoffee.com/geardisplay).
 
-The first coffees will go towards the Google Play developer account, which costs $25, so I can put the app on the Play
-Store and make it easier to install. Thank you!
+If the coffees cover the $25 fee for a Google Play developer account, I will use them to try to get the app onto the Play
+Store, which would make it easier to install. Thank you!
 
 ## How it works
 
