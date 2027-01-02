@@ -4,6 +4,8 @@ A free Android app that shows your current virtual gear in very large numbers on
 
 **Works with the ThinkRider X2Max and VS200 shifter**, with the shifter paired directly to the trainer.
 
+**Your training app must connect to the trainer by ANT+, not Bluetooth.** See [What you need](#what-you-need).
+
 Not connected with or endorsed by ThinkRider. Use it at your own risk.
 
 <p>
@@ -34,9 +36,17 @@ exactly as before.
 - An X2Max with a VS200 paired to it. That is the only trainer it has been tested on. Others that work with the VS200
   may work too. If you try one, please say how it went in [Issues](../../issues).
 - A phone with Android 8 or later. There is no iPhone version.
+- A training app connected to the trainer by **ANT+**, which on most computers means plugging in a USB ANT+ dongle.
 
-It has been used alongside ROUVY. If the trainer will not accept a second Bluetooth connection from your phone while
-your training app is connected, Gear Display cannot connect.
+Gear Display needs the trainer's Bluetooth connection for itself. This is what happened with ROUVY on a laptop and an X2Max:
+
+| ROUVY connected by | Gear Display connected by | Result |
+|---|---|---|
+| ANT+ | Bluetooth | Works |
+| Bluetooth | Bluetooth | Gear Display cannot connect |
+
+Other training apps have not been tested, but expect the same. If yours can only use Bluetooth, Gear Display will not work
+alongside it.
 
 ## Install
 
@@ -48,7 +58,7 @@ Install a newer version straight over the old one to keep your settings.
 
 ## First ride
 
-1. Start your training app and connect it to the trainer as usual.
+1. Start your training app and connect it to the trainer by ANT+, not Bluetooth.
 2. If another trainer app is open on any phone, close it.
 3. Open Gear Display, tap **Connect trainer**, allow Bluetooth and choose the trainer. On Android 11 or earlier, Android
    asks for location permission instead, because it treats a Bluetooth search as location use.
